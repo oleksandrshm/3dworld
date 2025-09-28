@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/3dworld/static/css/main.57e4156b.css",
+    "main.js": "/3dworld/static/js/main.630c7032.js",
+    "static/js/453.c375da42.chunk.js": "/3dworld/static/js/453.c375da42.chunk.js",
+    "index.html": "/3dworld/index.html",
+    "main.57e4156b.css.map": "/3dworld/static/css/main.57e4156b.css.map",
+    "main.630c7032.js.map": "/3dworld/static/js/main.630c7032.js.map",
+    "453.c375da42.chunk.js.map": "/3dworld/static/js/453.c375da42.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.57e4156b.css",
+    "static/js/main.630c7032.js"
+  ]
+}
