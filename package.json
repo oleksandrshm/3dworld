@@ -2,7 +2,7 @@
   "name": "threejs-world",
   "version": "0.1.0",
   "private": true,
-  "homepage": "https://B626.github.io/3d-world/",
+  "homepage": "https://oleksandrshm.github.io/3dworld",
   "dependencies": {
     "@react-three/drei": "^8.20.2",
     "@react-three/fiber": "^8.0.0-beta.9",
